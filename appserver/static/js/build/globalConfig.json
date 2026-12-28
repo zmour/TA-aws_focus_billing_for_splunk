@@ -460,7 +460,7 @@
     "meta": {
         "name": "TA-aws_focus_billing_for_splunk",
         "restRoot": "TA_aws_focus_billing_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "AWS FOCUS and CUR 2.0 Billing Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
